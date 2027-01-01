@@ -1,0 +1,4 @@
+model,domain,calls,valid_calls,MAE,gate_acceptance_all_attempts
+qwen2.5:1.5b,safety,6,6,0.2719,0.0
+qwen2.5:1.5b,traffic,6,6,0.2529,0.1667
+qwen2.5:1.5b,weather,6,6,0.2247,0.0
