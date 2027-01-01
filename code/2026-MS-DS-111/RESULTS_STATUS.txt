@@ -1,7 +1,0 @@
-RESULTS STATUS
-
-The source archive inspected for this clean package contained source code, a Colab notebook, an Ollama log, and a govllm_mock_test folder. It did not contain the full actual experiment's calls.jsonl, scenarios.json, or generated analysis CSV files.
-
-Therefore no actual research results have been inserted into results/actual/. This folder is intentionally empty. Do not treat mock-test output as actual results.
-
-After the full Colab run, copy the complete results/actual folder (especially calls.jsonl and scenarios.json) into this project and run analyze.py and make_manuscript_tables.py as described in README.md.

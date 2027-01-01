@@ -1,4 +1,0 @@
-model,confidence,calls,MAE,gate_acceptance
-mock-model,3.0,4,0.0391,0.75
-mock-model,4.0,17,0.0549,0.4118
-mock-model,5.0,7,0.0496,0.5714

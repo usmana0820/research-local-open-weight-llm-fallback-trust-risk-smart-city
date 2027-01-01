@@ -1,3 +1,0 @@
-﻿Model,Invalid rate,MAE (95% CI),R error,T error,Repeat SD (R),Repeat SD (T),Median latency (s)
-qwen2.5:1.5b,0.0%,0.239 (0.216–0.263),0.353,0.125,0.139,0.080,0.69
-llama3.2:3b,5.0%,0.247 (0.224–0.270),0.361,0.133,0.100,0.056,1.42
