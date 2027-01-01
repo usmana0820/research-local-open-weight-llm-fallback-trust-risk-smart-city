@@ -1,0 +1,7 @@
+model,domain,calls,valid_calls,MAE,gate_acceptance_all_attempts
+llama3.2:3b,safety,60,55,0.2899,0.0167
+llama3.2:3b,traffic,60,58,0.2283,0.0
+llama3.2:3b,weather,60,58,0.2253,0.0167
+qwen2.5:1.5b,safety,60,60,0.2494,0.0333
+qwen2.5:1.5b,traffic,60,60,0.251,0.0
+qwen2.5:1.5b,weather,60,60,0.2166,0.0333

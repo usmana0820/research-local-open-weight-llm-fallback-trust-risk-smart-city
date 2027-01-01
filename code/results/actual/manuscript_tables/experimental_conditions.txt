@@ -1,0 +1,9 @@
+EXPERIMENTAL CONDITIONS  (reflects the computer where THIS script ran; if the experiment ran elsewhere, e.g. in Colab, fill the lines by hand)
+
+Date of this report: 2026-12-29 16:19
+Operating system: Windows-11-10.0.26200-SP0
+Processor: Intel64 Family 6 Model 142 Stepping 9, GenuineIntel; logical cores: 4
+Memory (RAM): 7.9 GB
+Graphics card: none detected (nvidia-smi not found)
+Python: 3.14.7
+Ollama: not reachable now (start it with 'ollama serve' to record its version and the model digests), or the runs were made elsewhere.

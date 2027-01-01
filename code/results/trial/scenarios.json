@@ -1,0 +1,251 @@
+[
+ {
+  "id": 0,
+  "domain": "weather",
+  "regime": "approve",
+  "x": {
+   "temperature": 0.57,
+   "precipitation": 0.22,
+   "humidity": 0.31,
+   "wind": 0.34,
+   "uv": 0.6
+  },
+  "mu": {
+   "temperature": 0.54,
+   "precipitation": 0.36,
+   "humidity": 0.43,
+   "wind": 0.42,
+   "uv": 0.57
+  },
+  "theta": {
+   "temperature": 0.2,
+   "precipitation": 0.2,
+   "humidity": 0.2,
+   "wind": 0.2,
+   "uv": 0.2
+  },
+  "prev_hrt": 0.86,
+  "s": 1,
+  "t_rep": 0.87,
+  "modifiers": {
+   "freshness": 0.91,
+   "integrity": 0.92,
+   "compliance": 0.89
+  },
+  "r_env": 0.0,
+  "t_hrt": 0.87515,
+  "r_service": 0.14,
+  "t_ctx": 0.6346064016690849,
+  "R_ref": 0.05600000000000001,
+  "T_ref": 0.7521841125332362,
+  "decision_ref": "approve"
+ },
+ {
+  "id": 1,
+  "domain": "weather",
+  "regime": "restrict",
+  "x": {
+   "temperature": 0.29,
+   "precipitation": 0.95,
+   "humidity": 0.0,
+   "wind": 0.04,
+   "uv": 0.7
+  },
+  "mu": {
+   "temperature": 0.61,
+   "precipitation": 0.58,
+   "humidity": 0.4,
+   "wind": 0.48,
+   "uv": 0.43
+  },
+  "theta": {
+   "temperature": 0.2,
+   "precipitation": 0.2,
+   "humidity": 0.2,
+   "wind": 0.2,
+   "uv": 0.2
+  },
+  "prev_hrt": 0.51,
+  "s": 1,
+  "t_rep": 0.58,
+  "modifiers": {
+   "freshness": 0.94,
+   "integrity": 0.92,
+   "compliance": 0.91
+  },
+  "r_env": 1.0,
+  "t_hrt": 0.5646,
+  "r_service": 0.49,
+  "t_ctx": 0.6462745656214874,
+  "R_ref": 0.796,
+  "T_ref": 0.6184398736576845,
+  "decision_ref": "restrict"
+ },
+ {
+  "id": 2,
+  "domain": "weather",
+  "regime": "deny",
+  "x": {
+   "temperature": 0.65,
+   "precipitation": 0.48,
+   "humidity": 0.94,
+   "wind": 1.0,
+   "uv": 0.24
+  },
+  "mu": {
+   "temperature": 0.55,
+   "precipitation": 0.58,
+   "humidity": 0.65,
+   "wind": 0.61,
+   "uv": 0.61
+  },
+  "theta": {
+   "temperature": 0.2,
+   "precipitation": 0.2,
+   "humidity": 0.2,
+   "wind": 0.2,
+   "uv": 0.2
+  },
+  "prev_hrt": 0.57,
+  "s": 0,
+  "t_rep": 0.42,
+  "modifiers": {
+   "freshness": 0.41,
+   "integrity": 0.6,
+   "compliance": 0.49
+  },
+  "r_env": 0.6,
+  "t_hrt": 0.5034,
+  "r_service": 0.43000000000000005,
+  "t_ctx": 0.34578682002140654,
+  "R_ref": 0.532,
+  "T_ref": 0.40782336766098093,
+  "decision_ref": "deny"
+ },
+ {
+  "id": 3,
+  "domain": "traffic",
+  "regime": "approve",
+  "load": 0.29,
+  "prev_hrt": 0.89,
+  "s": 1,
+  "t_rep": 0.92,
+  "modifiers": {
+   "freshness": 0.88,
+   "integrity": 0.85,
+   "compliance": 0.9
+  },
+  "r_env": 0.0,
+  "t_hrt": 0.9029,
+  "r_service": 0.10999999999999999,
+  "t_ctx": 0.6134974224898336,
+  "R_ref": 0.033,
+  "T_ref": 0.7562886542333498,
+  "decision_ref": "approve"
+ },
+ {
+  "id": 4,
+  "domain": "traffic",
+  "regime": "restrict",
+  "load": 0.71,
+  "prev_hrt": 0.7,
+  "s": 0,
+  "t_rep": 0.76,
+  "modifiers": {
+   "freshness": 0.93,
+   "integrity": 0.97,
+   "compliance": 0.94
+  },
+  "r_env": 1.0,
+  "t_hrt": 0.6292,
+  "r_service": 0.30000000000000004,
+  "t_ctx": 0.6625605171726316,
+  "R_ref": 0.79,
+  "T_ref": 0.6511512202995916,
+  "decision_ref": "restrict"
+ },
+ {
+  "id": 5,
+  "domain": "traffic",
+  "regime": "deny",
+  "load": 0.42,
+  "prev_hrt": 0.68,
+  "s": 1,
+  "t_rep": 0.55,
+  "modifiers": {
+   "freshness": 0.47,
+   "integrity": 0.38,
+   "compliance": 0.48
+  },
+  "r_env": 0.0,
+  "t_hrt": 0.7077500000000001,
+  "r_service": 0.31999999999999995,
+  "t_ctx": 0.30865425662053025,
+  "R_ref": 0.096,
+  "T_ref": 0.5005394900373794,
+  "decision_ref": "deny"
+ },
+ {
+  "id": 6,
+  "domain": "safety",
+  "regime": "approve",
+  "hazard_events": 0,
+  "prev_hrt": 0.93,
+  "s": 1,
+  "t_rep": 0.79,
+  "modifiers": {
+   "freshness": 1.0,
+   "integrity": 0.93,
+   "compliance": 0.86
+  },
+  "r_env": 0.0,
+  "t_hrt": 0.9310499999999999,
+  "r_service": 0.06999999999999995,
+  "t_ctx": 0.6497682803227809,
+  "R_ref": 0.013999999999999986,
+  "T_ref": 0.7896215513462942,
+  "decision_ref": "approve"
+ },
+ {
+  "id": 7,
+  "domain": "safety",
+  "regime": "restrict",
+  "hazard_events": 1,
+  "prev_hrt": 0.87,
+  "s": 1,
+  "t_rep": 0.72,
+  "modifiers": {
+   "freshness": 0.97,
+   "integrity": 0.96,
+   "compliance": 0.94
+  },
+  "r_env": 1.0,
+  "t_hrt": 0.8769,
+  "r_service": 0.13,
+  "t_ctx": 0.6696095623761991,
+  "R_ref": 0.8260000000000001,
+  "T_ref": 0.7390104008926477,
+  "decision_ref": "restrict"
+ },
+ {
+  "id": 8,
+  "domain": "safety",
+  "regime": "deny",
+  "hazard_events": 0,
+  "prev_hrt": 0.74,
+  "s": 1,
+  "t_rep": 0.62,
+  "modifiers": {
+   "freshness": 0.47,
+   "integrity": 0.58,
+   "compliance": 0.5
+  },
+  "r_env": 0.0,
+  "t_hrt": 0.7619,
+  "r_service": 0.26,
+  "t_ctx": 0.3602439190567411,
+  "R_ref": 0.05199999999999999,
+  "T_ref": 0.5568947362865606,
+  "decision_ref": "deny"
+ }
+]

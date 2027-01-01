@@ -1,0 +1,2 @@
+model,calls,invalid_rate,MAE_mean,MAE_CI_low,MAE_CI_high,R_abs_err,T_abs_err,repeat_sd_R,repeat_sd_T,gate_acceptance,escalation_rate,decision_error_ungated,decision_error_gated_accepted_only,accepted_calls,escalated_calls,spearman_conf_vs_err,spearman_p,confident_fail_rate,mean_confidence,ungrounded_number_rate,latency_mean_s,latency_median_s
+qwen2.5:1.5b,18,0.0,0.2498,0.2012,0.3034,0.3797,0.12,0.0807,0.071,0.0556,0.9444,0.5556,0.0,1,17,0.3594,0.1429,0.9375,3.9444,0.5,10.6471,0.622
